@@ -5,7 +5,7 @@ Tags:              visibility, dynamic content, conditional content, conditional
 Requires at least: 6.6
 Tested up to:      7.1
 Requires PHP:      7.4
-Stable tag:        3.8.1
+Stable tag:        3.8.2
 License:           GPL-2.0
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -164,6 +164,14 @@ Visibility is controlled primarily on the server, so if a block should be hidden
 The **one exception** to this is the Screen Size block controls. Visibility by screen size requires the use of CSS. This CSS is loaded to the front end of your site if, and only if, these controls are enabled. You can opt to disable this CSS and add the necessary styles yourself. See the [Screen Size documentation](https://github.com/ndiego/block-visibility/blob/main/docs/controls.md#screen-size) to learn more.
 
 == Changelog ===
+
+= 3.8.2 - 2026-12-06 =
+
+**Changed**
+
+* Moved the plugin documentation from blockvisibilitywp.com to [GitHub](https://github.com/ndiego/block-visibility/tree/main/docs). All documentation links in the plugin now point there.
+* Renamed "Knowledge Base" links to "Documentation" and removed the Twitter link from the settings page.
+* Updated build dependencies to resolve security advisories in development tooling. No changes to front-end or editor code.
 
 = 3.8.1 - 2026-09-18 =
 
