@@ -15,9 +15,7 @@ Before submitting a bug report:
 - Check if the bug is caused by a theme by activating a default theme e.g. Twenty Twenty.
 - Check if the bug has already been reported by searching https://github.com/ndiego/block-visibility/issues.
 
-If this issue is related to the Block Visibility Pro plugin, please report it at https://github.com/ndiego/block-visibility-pro-issue-tracker/issues.
-
-If this is a security issue, please report it directly to info@blockvisibilitywp.com.
+If this is a security issue, please do not open a public issue. Report it privately instead: https://github.com/ndiego/block-visibility/security/advisories/new
 -->
 
 ## Description

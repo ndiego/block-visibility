@@ -24,12 +24,10 @@ export default function Footer( props ) {
 		plugin: {
 			title: __( 'Block Visibility', 'block-visibility' ) + ' ' + pluginVariables.version, // eslint-disable-line
 			url: links.settings.home,
-			rel: 'external',
 		},
 		docs: {
-			title: __( 'Knowledge Base', 'block-visibility' ),
-			url: links.settings.knowledgeBase,
-			rel: 'external',
+			title: __( 'Documentation', 'block-visibility' ),
+			url: links.settings.docs,
 		},
 		support: {
 			title: __( 'Support', 'block-visibility' ),
@@ -38,10 +36,6 @@ export default function Footer( props ) {
 		repo: {
 			title: __( 'GitHub', 'block-visibility' ),
 			url: links.general.gitHub,
-		},
-		twitter: {
-			title: __( 'Twitter', 'block-visibility' ),
-			url: links.general.twitter,
 		},
 	};
 

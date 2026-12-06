@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:         Block Visibility
- * Plugin URI:          https://www.blockvisibilitywp.com/
+ * Plugin URI:          https://github.com/ndiego/block-visibility
  * Description:         Provides visibility controls and scheduling functionality to all WordPress blocks.
  * Version:             3.8.1
  * Requires at least:   6.6

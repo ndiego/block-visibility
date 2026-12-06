@@ -32,9 +32,9 @@ export default function Masthead( props ) {
 			url: links.general.orgSupport,
 			icon: lifesaver,
 		},
-		knowledgeBase: {
-			title: __( 'Knowledge Base', 'block-visibility' ),
-			url: links.settings.knowledgeBase,
+		docs: {
+			title: __( 'Documentation', 'block-visibility' ),
+			url: links.settings.docs,
 			icon: institution,
 		},
 	};

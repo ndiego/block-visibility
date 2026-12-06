@@ -24,7 +24,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: block-visibility.php
-msgid "https://www.blockvisibilitywp.com/"
+msgid "https://github.com/ndiego/block-visibility"
 msgstr ""
 
 #. Description of the plugin

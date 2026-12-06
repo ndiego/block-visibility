@@ -52,8 +52,8 @@ function add_plugin_row_meta( $plugin_meta, $plugin_file ) {
 		return $plugin_meta;
 	}
 
-	$getting_started  = '<a href="https://www.blockvisibilitywp.com/knowledge-base/guide-to-getting-started-with-block-visibility/" aria-label="' . esc_attr( __( 'Navigate to the Block Visibility Getting Started page.', 'block-visibility' ) ) . '" target="_blank">';
-	$getting_started .= __( 'Getting Started', 'block-visibility' );
+	$getting_started  = '<a href="https://github.com/ndiego/block-visibility/tree/main/docs" aria-label="' . esc_attr( __( 'View the Block Visibility documentation on GitHub.', 'block-visibility' ) ) . '" target="_blank">';
+	$getting_started .= __( 'Documentation', 'block-visibility' );
 	$getting_started .= '</a>';
 
 	$review_link  = '<a href="https://wordpress.org/support/plugin/block-visibility/reviews/?filter=5" aria-label="' . esc_attr( __( 'Review Block Visibility on WordPress.org', 'block-visibility' ) ) . '" target="_blank">';

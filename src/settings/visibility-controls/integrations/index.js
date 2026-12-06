@@ -54,7 +54,7 @@ export default function Integrations( props ) {
 							'block-visibility'
 						) }
 						subMessage={ __(
-							'Visit the plugin Knowledge Base for more information on configuring third-party integration controls and what integrations are currently available in Block Visibility.',
+							'Visit the plugin documentation for more information on configuring third-party integration controls and what integrations are currently available in Block Visibility.',
 							'block-visibility'
 						) }
 						link={ links.settings.visibilityControlsIntegrations }

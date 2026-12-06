@@ -72,7 +72,7 @@ While there are countless applications for conditional blocks, here are a few ex
 * Show or hide specific content on desktops, tablets, or mobile devices.
 * Restrict content so it's only visible to your customers, members, or subscribers.
 * Display messaging to logged-out users, encouraging them to subscribe to your blog.
-* Create unique marketing campaigns using query string parameters to display personalized messaging ([See it in action](https://www.blockvisibilitywp.com?bv_query=example))
+* Create unique marketing campaigns using query string parameters to display personalized messaging
 * Conditionally display elements in the Site Editor using advanced visibility logic.
 * Increase visitor engagement and conversions with dynamic content and personalization.
 
@@ -87,7 +87,7 @@ Block Visibility is for you whether you're building a sophisticated time-based p
 **3. Helpful Support and Continuous Development**
 Block Visibility is designed, developed, and supported by Nick Diego with contributions from the broader Block Visibility community. Have an idea for additional block logic? Let us know in the plugin support forum.
 
-- [Knowledge Base (Documentation)](https://www.blockvisibilitywp.com/knowledge-base/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme)
+- [Documentation](https://github.com/ndiego/block-visibility/tree/main/docs)
 - [Support Forum](https://wordpress.org/support/plugin/block-visibility/)
 
 For an **unbiased review**, the plugin was featured on [WordPress Tavern](https://wptavern.com/show-and-hide-content-via-the-block-visibility-wordpress-plugin).
@@ -98,19 +98,17 @@ Block Visibility is designed to work with **any** block and is tested with these
 
 **Compatibility + Direct Integration**
 
-* [WooCommerce](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-woocommerce-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme)
-* [Advanced Custom Fields](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-advanced-custom-fields-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme)
-* [Easy Digital Downloads](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-how-to-use-the-easy-digital-downloads-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme)
-* [WP Fusion](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-wp-fusion-control/)
+* [WooCommerce](https://github.com/ndiego/block-visibility/blob/main/docs/integrations.md#woocommerce)
+* [Advanced Custom Fields](https://github.com/ndiego/block-visibility/blob/main/docs/integrations.md#advanced-custom-fields)
+* [Easy Digital Downloads](https://github.com/ndiego/block-visibility/blob/main/docs/integrations.md#easy-digital-downloads)
+* [WP Fusion](https://github.com/ndiego/block-visibility/blob/main/docs/integrations.md#wp-fusion)
 
 === Stay Connected ===
 
-Stay up-to-date on Block Visibility using the links below. The plugin is also being developed transparently on GitHub, so give it a star and follow along! 😉
+Block Visibility is developed in the open on GitHub, where you'll also find the documentation. Give it a star and follow along! 😉
 
-* [Plugin Website](https://www.blockvisibilitywp.com/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme)
-* [Knowledge Base](https://www.blockvisibilitywp.com/knowledge-base/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme)
+* [Documentation](https://github.com/ndiego/block-visibility/tree/main/docs)
 * [YouTube Channel](https://www.youtube.com/channel/UCDsTrm-1766AmNqwdzwJ4KQ)
-* [Follow on Twitter](https://twitter.com/BlockVisibility)
 * [View on GitHub](https://github.com/ndiego/block-visibility)
 
 == Screenshots ==
@@ -163,7 +161,7 @@ No. Block Visibility is designed specifically for the WordPress block Editor and
 = Is block visibility controlled using CSS? =
 Visibility is controlled primarily on the server, so if a block should be hidden based on the set block controls, it will not even be rendered. This functionality ensures the plugin does not load any additional resources on the front end of your site, thereby optimizing performance.
 
-The **one exception** to this is the Screen Size block controls. Visibility by screen size requires the use of CSS. This CSS is loaded to the front end of your site if, and only if, these controls are enabled. You can opt to disable this CSS and add the necessary styles yourself. Visit the plugin [Knowledge Base](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-screen-size-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) to learn more.
+The **one exception** to this is the Screen Size block controls. Visibility by screen size requires the use of CSS. This CSS is loaded to the front end of your site if, and only if, these controls are enabled. You can opt to disable this CSS and add the necessary styles yourself. See the [Screen Size documentation](https://github.com/ndiego/block-visibility/blob/main/docs/controls.md#screen-size) to learn more.
 
 == Changelog ===
 
@@ -316,8 +314,8 @@ The **one exception** to this is the Screen Size block controls. Visibility by s
 
 **Added**
 
-* [WooCommerce] Added the [WooCommerce](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-woocommerce-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control. ([#83](https://github.com/ndiego/block-visibility/pull/83))
-* [Easy Digital Downloads] Added the [Easy Digital Downloads](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-how-to-use-the-easy-digital-downloads-control/-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control. ([#87](https://github.com/ndiego/block-visibility/pull/87))
+* [WooCommerce] Added the WooCommerce control. ([#83](https://github.com/ndiego/block-visibility/pull/83))
+* [Easy Digital Downloads] Added the Easy Digital Downloads control. ([#87](https://github.com/ndiego/block-visibility/pull/87))
 * Added a Command Palette command for "Manage Visibility Presets". Requires WordPress 6.3+ or the latest version of Gutenberg. ([#84](https://github.com/ndiego/block-visibility/pull/84))
 * Added a Block Visibility Pro deprecation notice when Pro is installed and active.
 
@@ -369,14 +367,14 @@ The **one exception** to this is the Screen Size block controls. Visibility by s
 
 **Added**
 
-* Added the [Browser & Device](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-browser-device-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
-* Added the [Cookie](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-cookie-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
-* Added the [Location](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-location-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
-* Added the [Metadata](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-metadata-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
-* Added the [Referral Source](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-referral-source-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
-* Added the [URL Path](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-url-path-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
-* Added the [Visibility Preset](https://blockvisibilitywp.com/knowledge-base/guide-to-visibility-presets/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
-* Added Day of Week and Time of Day functionality to the [Date & Time](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-date-time-control/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control.
+* Added the Browser & Device control.
+* Added the Cookie control.
+* Added the Location control.
+* Added the Metadata control.
+* Added the Referral Source control.
+* Added the URL Path control.
+* Added the Visibility Preset control.
+* Added Day of Week and Time of Day functionality to the Date & Time control.
 * Added control set utility support.
 * Added local visibility control support.
 * Added the `ControlSetControls-` and `ControlSetControlsIntegrations-` slots for adding visibility control editor UI elements.
@@ -473,7 +471,7 @@ The **one exception** to this is the Screen Size block controls. Visibility by s
 
 **Upgrade Notice**
 
-Block Visibility now requires WordPress 6.0+ with version 2.5.0 and users of the Pro add-on will need to upgrade to Pro 1.6.0 to take advantage of these latest enhancements. There have also been updates to the way visibility defaults work. Check out the [release article](https://blockvisibilitywp.com/block-visibility-2-5-0-and-pro-1-6-0-release-notes/) for more information.
+Block Visibility now requires WordPress 6.0+ with version 2.5.0 and users of the Pro add-on will need to upgrade to Pro 1.6.0 to take advantage of these latest enhancements. There have also been updates to the way visibility defaults work. Check out the release article for more information.
 
 **Added**
 
@@ -735,14 +733,14 @@ Block Visibility now requires WordPress 6.0+ with version 2.5.0 and users of the
 * Fixed unnecessary re-renders and loss of focus for slotted components by relocating withFilter HOCs outside of all render functions.
 * Fixed error in the Date & Time frontend test.
 * Fixed labels on the Query String control that were previously not translatable.
-* Fixed incorrect links to the plugin [Knowledge Base](https://www.blockvisibilitywp.com/knowledge-base/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme).
+* Fixed incorrect links to the plugin Knowledge Base.
 
 = 1.8.0 - 2021-04-13 =
 
 **Added**
 
-* Added the [Advanced Custom Field](https://www.blockvisibilitywp.com/knowledge-base/visibility-controls/advanced-custom-fields/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control, the second third-party integration for Block Visibility! 🎉
-* Added functionality for multiple [Date & Time](https://www.blockvisibilitywp.com/knowledge-base/visibility-controls/date-time/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) schedules. 🎉
+* Added the Advanced Custom Field control, the second third-party integration for Block Visibility! 🎉
+* Added functionality for multiple Date & Time schedules. 🎉
 * Added the ability "invert" the Date & Time control per-block. By default, this control allows you to **show** the selected block if at least one schedule applies. You can now optionally **hide** the block if at least one schedule applies!
 * Added the ability to set default visibility controls.
 * Added the ability to easily reset the visibility controls on each block.
@@ -771,8 +769,8 @@ Block Visibility now requires WordPress 6.0+ with version 2.5.0 and users of the
 
 **Added**
 
-* Added the [WP Fusion](https://www.blockvisibilitywp.com/knowledge-base/visibility-controls/wp-fusion/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control, the first third-party integration for Block Visibility! 🎉
-* Added the [Query String](https://www.blockvisibilitywp.com/knowledge-base/visibility-controls/query-string/?bv_query=readme&utm_source=block_visibility&utm_medium=plugin&utm_campaign=readme) control, significantly increasing the marketing capabilities of Block Visibility! 🎉
+* Added the WP Fusion control, the first third-party integration for Block Visibility! 🎉
+* Added the Query String control, significantly increasing the marketing capabilities of Block Visibility! 🎉
 * Added `react-select` as a project dependency for all multi-select fields.
 
 **Changed**
