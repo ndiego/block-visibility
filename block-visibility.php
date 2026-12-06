@@ -3,7 +3,7 @@
  * Plugin Name:         Block Visibility
  * Plugin URI:          https://github.com/ndiego/block-visibility
  * Description:         Provides visibility controls and scheduling functionality to all WordPress blocks.
- * Version:             3.8.1
+ * Version:             3.8.2
  * Requires at least:   6.6
  * Requires PHP:        7.4
  * Author:              Nick Diego
@@ -20,7 +20,7 @@ namespace BlockVisibility;
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'BLOCK_VISIBILITY_VERSION', '3.8.1' );
+define( 'BLOCK_VISIBILITY_VERSION', '3.8.2' );
 define( 'BLOCK_VISIBILITY_PLUGIN_FILE', __FILE__ );
 define( 'BLOCK_VISIBILITY_ABSPATH', dirname( BLOCK_VISIBILITY_PLUGIN_FILE ) . '/' );
 define( 'BLOCK_VISIBILITY_PLUGIN_URL', plugin_dir_url( BLOCK_VISIBILITY_PLUGIN_FILE ) );
