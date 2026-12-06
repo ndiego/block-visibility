@@ -60,7 +60,14 @@
 		},
 		"markdownlint-cli": "^0.49.1",
 		"sockjs": {
-			"uuid": "^11.1.1"
-		}
+			"uuid": "^11.1.1",
+			"websocket-driver": "^0.8.3"
+		},
+		"glob@>=10 <14.0.6": "^14.0.6",
+		"minimatch@>=7 <11.0.8": "^11.0.8",
+		"js-yaml@>=5 <5.5.0": "^5.5.0",
+		"katex": "^0.19.1",
+		"smol-toml": "^1.9.1",
+		"brace-expansion@<1.1.21": "^1.1.22"
 	}
 }
