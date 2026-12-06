@@ -155,7 +155,7 @@ export default function Editor( props ) {
 						'Settings that impact the Editor, such as contextual indicators for when a block has visibility controls, as well as additional toolbar options.',
 						'block-visibility'
 					) }
-					link={ links.settings.general }
+					link={ links.settings.blockEditor }
 				/>
 			</div>
 			<div className="settings-panel__container">

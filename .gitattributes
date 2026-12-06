@@ -5,7 +5,9 @@
 # Items to ignore when downloading a zip #
 ##########################################
 .github export-ignore
-.wordpress-org export-ignore
+_wordpress-org export-ignore
+_playground export-ignore
+docs export-ignore
 src/ export-ignore
 .gitattributes export-ignore
 .gitignore export-ignore

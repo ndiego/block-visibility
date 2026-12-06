@@ -17,15 +17,27 @@ Watch the [Plugin Overview](https://www.youtube.com/watch?v=CW1L4vBpXjw) demo vi
 
 Block Visibility also includes direct integrations for the following third-party services.
 
-* [WooCommerce](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-woocommerce-control/?bv_query=readme&utm_source=block_visibility&utm_medium=github&utm_campaign=readme)
-* [Advanced Custom Fields](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-advanced-custom-fields-control/?bv_query=readme&utm_source=block_visibility&utm_medium=github&utm_campaign=readme)
-* [Easy Digital Downloads](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-how-to-use-the-easy-digital-downloads-control/-control/?bv_query=readme&utm_source=block_visibility&utm_medium=github&utm_campaign=readme)
-* [WP Fusion](https://blockvisibilitywp.com/knowledge-base/how-to-use-the-wp-fusion-control/?bv_query=readme&utm_source=block_visibility&utm_medium=github&utm_campaign=readme)
+* [WooCommerce](docs/integrations.md#woocommerce)
+* [Advanced Custom Fields](docs/integrations.md#advanced-custom-fields)
+* [Easy Digital Downloads](docs/integrations.md#easy-digital-downloads)
+* [WP Fusion](docs/integrations.md#wp-fusion)
 
-## Connect
-- [Learn more at Blockvisibilitywp.com](https://www.blockvisibilitywp.com/)
+## Documentation
+
+Documentation lives in the [`docs`](docs/) folder of this repository:
+
+- [Getting started](docs/getting-started.md)
+- [Settings](docs/settings.md)
+- [Visibility controls](docs/controls.md)
+- [Integrations](docs/integrations.md)
+- [Developers](docs/developers.md)
+- [FAQ](docs/faq.md)
+
+## Support
+
+- [Support forum on WordPress.org](https://wordpress.org/support/plugin/block-visibility/)
+- [Report a bug or request a feature](https://github.com/ndiego/block-visibility/issues)
 - [Download on WordPress.org](https://wordpress.org/plugins/block-visibility/)
-- [Follow on Twitter](https://twitter.com/BlockVisibility)
 
 ## Installation
 

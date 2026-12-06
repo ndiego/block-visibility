@@ -1,97 +1,58 @@
-const BV_HOME = 'https://www.blockvisibilitywp.com/';
-const BV_KNOWLEDGE_BASE = `${ BV_HOME }knowledge-base/`;
+const BV_GITHUB = 'https://github.com/ndiego/block-visibility';
+const BV_DOCS_HOME = `${ BV_GITHUB }/tree/main/docs`;
+const BV_DOCS = `${ BV_GITHUB }/blob/main/docs/`;
 
-const campaigns = {
-	pluginReferralsEditor:
-		'utm_source=plugin&utm_medium=editor&utm_campaign=plugin_referrals',
-	pluginReferralsSettings:
-		'utm_source=plugin&utm_medium=settings&utm_campaign=plugin_referrals',
-};
-const query = {
-	learnMore: 'bv_query=learn_more',
-};
-
-const buildKnowledgeBaseLink = ( path, campaign ) => {
-	return `${ BV_KNOWLEDGE_BASE }${ path }?${ query.learnMore }&${ campaign }`;
-};
+const docsLink = ( file, anchor = '' ) =>
+	`${ BV_DOCS }${ file }${ anchor ? `#${ anchor }` : '' }`;
 
 const links = {
 	general: {
-		home: BV_HOME,
+		home: BV_GITHUB,
+		docs: BV_DOCS_HOME,
 		orgSupport: 'https://wordpress.org/support/plugin/block-visibility',
 		orgReviews:
 			'https://wordpress.org/support/plugin/block-visibility/reviews/?filter=5',
-		gitHub: 'https://github.com/ndiego/block-visibility',
-		twitter: 'https://twitter.com/BlockVisibility',
+		gitHub: BV_GITHUB,
 	},
 	settings: {
-		home: `${ BV_HOME }?${ query.learnMore }&${ campaigns.pluginReferralsSettings }`,
-		knowledgeBase: `${ BV_KNOWLEDGE_BASE }?${ query.learnMore }&${ campaigns.pluginReferralsSettings }`,
-		general: buildKnowledgeBaseLink(
-			'how-to-configure-the-general-settings/',
-			campaigns.pluginReferralsSettings
+		home: BV_GITHUB,
+		docs: BV_DOCS_HOME,
+		general: docsLink( 'settings.md', 'general-settings' ),
+		blockEditor: docsLink( 'settings.md', 'block-editor' ),
+		fullControlMode: docsLink( 'settings.md', 'full-control-mode' ),
+		blockManager: docsLink( 'settings.md', 'block-manager' ),
+		visibilityControls: docsLink(
+			'settings.md',
+			'visibility-control-settings'
 		),
-		blockManager: buildKnowledgeBaseLink(
-			'how-to-configure-the-block-manager/',
-			campaigns.pluginReferralsSettings
-		),
-		visibilityControls: buildKnowledgeBaseLink(
-			'guide-to-visibility-controls-in-block-visibility/',
-			campaigns.pluginReferralsSettings
-		),
-		visibilityControlsIntegrations: buildKnowledgeBaseLink(
-			'guide-to-third-party-integrations-in-block-visibility/',
-			campaigns.pluginReferralsSettings
-		),
+		visibilityControlsIntegrations: docsLink( 'integrations.md' ),
 	},
 	editor: {},
 };
 
-const controls = [
-	'acf',
-	'browserDevice',
-	'cookie',
-	'dateTime',
-	'edd',
-	'hideBlock',
-	'location',
-	'metadata',
-	'queryString',
-	'referralSource',
-	'screenSize',
-	'urlPath',
-	'userRole',
-	'visibilityPresets',
-	'woocommerce',
-	'wpFusion',
-];
-
-const camelToKebabCase = ( string ) =>
-	string.replace( /[A-Z]/g, ( letter ) => `-${ letter.toLowerCase() }` );
-
-const getControlPath = ( control ) => {
-	if ( control === 'VisibilityPresets' ) {
-		return 'guide-to-visibility-presets/';
-	}
-
-	let kebabControl = camelToKebabCase( control ).toLowerCase();
-	if ( kebabControl === 'edd' ) {
-		kebabControl = 'easy-digital-downloads';
-	}
-
-	return `how-to-use-the-${ kebabControl }-control/`;
+// Maps each visibility control to its section in the docs.
+const controls = {
+	acf: docsLink( 'integrations.md', 'advanced-custom-fields' ),
+	browserDevice: docsLink( 'controls.md', 'browser--device' ),
+	cookie: docsLink( 'controls.md', 'cookie' ),
+	dateTime: docsLink( 'controls.md', 'date--time' ),
+	edd: docsLink( 'integrations.md', 'easy-digital-downloads' ),
+	hideBlock: docsLink( 'controls.md', 'hide-block' ),
+	location: docsLink( 'controls.md', 'location' ),
+	metadata: docsLink( 'controls.md', 'metadata' ),
+	queryString: docsLink( 'controls.md', 'query-string' ),
+	referralSource: docsLink( 'controls.md', 'referral-source' ),
+	screenSize: docsLink( 'controls.md', 'screen-size' ),
+	urlPath: docsLink( 'controls.md', 'url-path' ),
+	userRole: docsLink( 'controls.md', 'user-role' ),
+	visibilityPresets: docsLink( 'getting-started.md', 'visibility-presets' ),
+	woocommerce: docsLink( 'integrations.md', 'woocommerce' ),
+	wpFusion: docsLink( 'integrations.md', 'wp-fusion' ),
 };
 
-controls.forEach( ( control ) => {
-	const path = getControlPath( control );
-	links.settings[ control ] = buildKnowledgeBaseLink(
-		path,
-		campaigns.pluginReferralsSettings
-	);
-	links.editor[ control ] = buildKnowledgeBaseLink(
-		path,
-		campaigns.pluginReferralsEditor
-	);
+Object.entries( controls ).forEach( ( [ control, url ] ) => {
+	links.settings[ control ] = url;
+	links.editor[ control ] = url;
 } );
 
 export default links;

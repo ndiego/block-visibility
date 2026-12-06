@@ -8,7 +8,7 @@
 		"type": "git",
 		"url": "git://github.com/ndiego/block-visibility.git"
 	},
-	"homepage": "https://www.blockvisibilitywp.com",
+	"homepage": "https://github.com/ndiego/block-visibility",
 	"engines": {
 		"node": "^22.22.2 || ^24.15.0 || >=26.0.0",
 		"npm": ">=10"

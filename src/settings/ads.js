@@ -43,14 +43,15 @@ export default function Ads( props ) {
 				</p>
 				<p>
 					{ __(
-						'Detailed documentation is also available on the plugin website.',
+						'Detailed documentation is also available on GitHub.',
 						'block-visibility'
 					) }
 					<ExternalLink
-						href={ links.settings.knowledgeBase }
+						href={ links.settings.docs }
 						target="_blank"
+						rel="noreferrer"
 					>
-						{ __( 'View Knowledge Base', 'block-visibility' ) }
+						{ __( 'View Documentation', 'block-visibility' ) }
 					</ExternalLink>
 				</p>
 			</div>
